@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use the trajectory-saving modification, please cite this repository and the original LIO-SAM paper."
+type: software
+title: "LIO-SAM-save-trajectory"
+authors:
+  - family-names: "Kim"
+    given-names: "TaeYoung"
+date-released: 2023-03-20
+repository-code: "https://github.com/Taeyoung96/LIO-SAM-save-trajectory"
+url: "https://github.com/Taeyoung96/LIO-SAM-save-trajectory"
