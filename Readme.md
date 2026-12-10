@@ -2,7 +2,22 @@
 
 ## What's new in this repository?  
 - Add simple function for saving trajectroy.  
-`void SaveWholeTrajectory(const std::string &traj_file)` in `mapOptmization.cpp`.   
+`void SaveWholeTrajectory(const std::string &traj_file)` in `mapOptmization.cpp`.
+
+## Citation
+
+If you use the trajectory-saving modification in this repository, please cite this repository **and** the [original LIO-SAM paper](https://github.com/TixiaoShan/LIO-SAM#paper). You can also use GitHub’s **Cite this repository** button to copy the software citation.
+
+```bibtex
+@software{Kim_LIO-SAM-save-trajectory_2023,
+  author = {Kim, TaeYoung},
+  title = {{LIO-SAM-save-trajectory}},
+  url = {https://github.com/Taeyoung96/LIO-SAM-save-trajectory},
+  year = {2023}
+}
+```
+
+
 
 ## Want to utilize docker?  
 - Step by step documentation in [LVI-SAM](https://github.com/TixiaoShan/LVI-SAM/blob/master/docker/docker_start.md)  
